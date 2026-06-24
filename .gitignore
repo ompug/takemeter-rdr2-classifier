@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.egg-info/
+.env
+artifacts/model/
+artifacts/checkpoints/
+data/raw/
+data/review/*.pre_utf8_backup.csv

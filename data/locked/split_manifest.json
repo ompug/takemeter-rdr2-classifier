@@ -1,0 +1,1211 @@
+{
+  "seed": 201,
+  "strategy": "stratified 70/15/15",
+  "counts": {
+    "train": 168,
+    "test": 36,
+    "validation": 36
+  },
+  "items": [
+    {
+      "id": "mslhc0w",
+      "final_label": "hot_take",
+      "split": "test"
+    },
+    {
+      "id": "msln0t7",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mslppbv",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mslqbp0",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mslrneh",
+      "final_label": "reaction",
+      "split": "validation"
+    },
+    {
+      "id": "mslyo75",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mslzset",
+      "final_label": "analysis",
+      "split": "test"
+    },
+    {
+      "id": "msm0ami",
+      "final_label": "hot_take",
+      "split": "validation"
+    },
+    {
+      "id": "msm0hqq",
+      "final_label": "hot_take",
+      "split": "test"
+    },
+    {
+      "id": "msm5hu0",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msm7h2y",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msma7sa",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msmh0qh",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msmk8rn",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msmkog6",
+      "final_label": "hot_take",
+      "split": "test"
+    },
+    {
+      "id": "msmmlqy",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msmn3sf",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msmnebt",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msmobvg",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msmoe48",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msmoqri",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msmse86",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msmslqz",
+      "final_label": "hot_take",
+      "split": "test"
+    },
+    {
+      "id": "msmt9ln",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msmu9dl",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msmuvd7",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msn0f36",
+      "final_label": "reaction",
+      "split": "validation"
+    },
+    {
+      "id": "msn1rji",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msn8gqd",
+      "final_label": "analysis",
+      "split": "test"
+    },
+    {
+      "id": "msna3df",
+      "final_label": "analysis",
+      "split": "validation"
+    },
+    {
+      "id": "msnanl2",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msnj7er",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msnlrln",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msnnkpe",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msno13l",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msnof3e",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msnqmm8",
+      "final_label": "hot_take",
+      "split": "validation"
+    },
+    {
+      "id": "msntm90",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msntrex",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msnwc87",
+      "final_label": "hot_take",
+      "split": "test"
+    },
+    {
+      "id": "msnxi7p",
+      "final_label": "hot_take",
+      "split": "validation"
+    },
+    {
+      "id": "mso17ye",
+      "final_label": "hot_take",
+      "split": "validation"
+    },
+    {
+      "id": "mso3jbv",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mso3q88",
+      "final_label": "hot_take",
+      "split": "test"
+    },
+    {
+      "id": "mso5d27",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mso6fbj",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mso8z9j",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msoa1vw",
+      "final_label": "analysis",
+      "split": "test"
+    },
+    {
+      "id": "msoa3fv",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msoel7s",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msogyn6",
+      "final_label": "analysis",
+      "split": "validation"
+    },
+    {
+      "id": "msolh30",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msonbia",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msoq2mg",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msot2wq",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msp1bho",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msp1j1a",
+      "final_label": "reaction",
+      "split": "test"
+    },
+    {
+      "id": "msp4cbw",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msp4u07",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mspfnya",
+      "final_label": "analysis",
+      "split": "test"
+    },
+    {
+      "id": "mspjfdq",
+      "final_label": "analysis",
+      "split": "validation"
+    },
+    {
+      "id": "mspmnl6",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mspqarw",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mspqcgk",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mspqgcc",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mspqupr",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msptjoy",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mspu07v",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mspylbl",
+      "final_label": "reaction",
+      "split": "validation"
+    },
+    {
+      "id": "msq3fzv",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msq3wax",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msq42nv",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msq5g7x",
+      "final_label": "reaction",
+      "split": "validation"
+    },
+    {
+      "id": "msqg2ii",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msqg6k1",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msqk05t",
+      "final_label": "reaction",
+      "split": "validation"
+    },
+    {
+      "id": "msql2h9",
+      "final_label": "reaction",
+      "split": "test"
+    },
+    {
+      "id": "msqoz4y",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msqvact",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msqwsfz",
+      "final_label": "reaction",
+      "split": "validation"
+    },
+    {
+      "id": "msr1in2",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msr5d5k",
+      "final_label": "analysis",
+      "split": "validation"
+    },
+    {
+      "id": "msriqqo",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msrl8od",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msro4y0",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msrr07j",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msrv983",
+      "final_label": "reaction",
+      "split": "test"
+    },
+    {
+      "id": "msrvg7p",
+      "final_label": "reaction",
+      "split": "test"
+    },
+    {
+      "id": "mss46kh",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mss4u8b",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mss71ff",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mssbtrq",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msser4d",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msshp2y",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mssjvsa",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mssjxen",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mssl0og",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mssmfqw",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mssop6j",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mssopu0",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mssrdzm",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mssru7m",
+      "final_label": "analysis",
+      "split": "validation"
+    },
+    {
+      "id": "msssv1o",
+      "final_label": "reaction",
+      "split": "validation"
+    },
+    {
+      "id": "mssveqx",
+      "final_label": "reaction",
+      "split": "test"
+    },
+    {
+      "id": "mssvv4v",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mssxccq",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mssyl0i",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mst2xul",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mst3nr1",
+      "final_label": "analysis",
+      "split": "test"
+    },
+    {
+      "id": "mst4hn2",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mstgtiu",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msth5ys",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mstifqd",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mstjvec",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mstrtye",
+      "final_label": "hot_take",
+      "split": "validation"
+    },
+    {
+      "id": "mstt8ol",
+      "final_label": "analysis",
+      "split": "test"
+    },
+    {
+      "id": "msty86o",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mstz72p",
+      "final_label": "hot_take",
+      "split": "test"
+    },
+    {
+      "id": "msu06yo",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msu45d7",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msu4jss",
+      "final_label": "analysis",
+      "split": "validation"
+    },
+    {
+      "id": "msu5juz",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msua33p",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msuctm5",
+      "final_label": "reaction",
+      "split": "validation"
+    },
+    {
+      "id": "msufobd",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msugpvv",
+      "final_label": "analysis",
+      "split": "validation"
+    },
+    {
+      "id": "msuh0y0",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msuhxm3",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msuilww",
+      "final_label": "analysis",
+      "split": "test"
+    },
+    {
+      "id": "msuizwr",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msuj216",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msukivn",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msumf4y",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msurqdn",
+      "final_label": "hot_take",
+      "split": "test"
+    },
+    {
+      "id": "msurw00",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msusknb",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msuxla1",
+      "final_label": "reaction",
+      "split": "test"
+    },
+    {
+      "id": "msv2zk9",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msv49gq",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msv4td0",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msvc4x4",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msvc6gs",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msvhnij",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mswcfz8",
+      "final_label": "analysis",
+      "split": "validation"
+    },
+    {
+      "id": "mswex44",
+      "final_label": "analysis",
+      "split": "validation"
+    },
+    {
+      "id": "mswjvlx",
+      "final_label": "reaction",
+      "split": "validation"
+    },
+    {
+      "id": "mswkyws",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mswzctq",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msx1fcm",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msx3g3v",
+      "final_label": "analysis",
+      "split": "validation"
+    },
+    {
+      "id": "msx4udm",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msx5bso",
+      "final_label": "reaction",
+      "split": "test"
+    },
+    {
+      "id": "msx7s1y",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msx8eui",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msxbm95",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msxbzwj",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msxcte6",
+      "final_label": "reaction",
+      "split": "test"
+    },
+    {
+      "id": "msxe0p3",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msxjctb",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msxoyyk",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msxp2xy",
+      "final_label": "reaction",
+      "split": "validation"
+    },
+    {
+      "id": "msxpgi4",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msxrwib",
+      "final_label": "hot_take",
+      "split": "test"
+    },
+    {
+      "id": "msxzxt8",
+      "final_label": "analysis",
+      "split": "validation"
+    },
+    {
+      "id": "msy2ctt",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msy31j1",
+      "final_label": "analysis",
+      "split": "validation"
+    },
+    {
+      "id": "msy3hgr",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msy539e",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msy77kp",
+      "final_label": "reaction",
+      "split": "test"
+    },
+    {
+      "id": "msy7xrt",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msyagpd",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msyas8e",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msyavi4",
+      "final_label": "reaction",
+      "split": "test"
+    },
+    {
+      "id": "msyb5ls",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msydf7f",
+      "final_label": "analysis",
+      "split": "test"
+    },
+    {
+      "id": "msydl8q",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msyg1wp",
+      "final_label": "reaction",
+      "split": "test"
+    },
+    {
+      "id": "msyg8jg",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msygisv",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msygqcq",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "msym95p",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msyvkp7",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "msyxeyd",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msz70mf",
+      "final_label": "reaction",
+      "split": "test"
+    },
+    {
+      "id": "msz7aqz",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "msza1z1",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mszangf",
+      "final_label": "analysis",
+      "split": "test"
+    },
+    {
+      "id": "mszcbxg",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mszf6o7",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mszh323",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mszknpo",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mszmfxv",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mszmi3x",
+      "final_label": "hot_take",
+      "split": "validation"
+    },
+    {
+      "id": "mszo1fg",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mszpfw6",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mszu9pu",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mszv3et",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mszv7kx",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt00vph",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt02zzs",
+      "final_label": "hot_take",
+      "split": "validation"
+    },
+    {
+      "id": "mt03nfv",
+      "final_label": "hot_take",
+      "split": "test"
+    },
+    {
+      "id": "mt05rmu",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mt062mw",
+      "final_label": "hot_take",
+      "split": "test"
+    },
+    {
+      "id": "mt07ttj",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt09rz1",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt0czm7",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt0o5ai",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mt0py0d",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt0vjy2",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt0w7wk",
+      "final_label": "reaction",
+      "split": "validation"
+    },
+    {
+      "id": "mt14juo",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mt1jspr",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt1rhv3",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt1uuh5",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mt1yed8",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mt2go9t",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mt2irl4",
+      "final_label": "hot_take",
+      "split": "validation"
+    },
+    {
+      "id": "mt2jv3l",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mt2ky64",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mt2l2hl",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mt2nge7",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt2ouea",
+      "final_label": "hot_take",
+      "split": "validation"
+    },
+    {
+      "id": "mt2qejz",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt2xhk4",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt2zd55",
+      "final_label": "reaction",
+      "split": "validation"
+    },
+    {
+      "id": "mt31wew",
+      "final_label": "analysis",
+      "split": "test"
+    },
+    {
+      "id": "mt32g9z",
+      "final_label": "hot_take",
+      "split": "validation"
+    },
+    {
+      "id": "mt33fpv",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mt3bc2k",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt3bzlk",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt3dw6s",
+      "final_label": "hot_take",
+      "split": "validation"
+    },
+    {
+      "id": "mt3k0x2",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mt3koet",
+      "final_label": "analysis",
+      "split": "train"
+    },
+    {
+      "id": "mt3rq0m",
+      "final_label": "analysis",
+      "split": "test"
+    },
+    {
+      "id": "mt3s8lr",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt3tbuc",
+      "final_label": "hot_take",
+      "split": "validation"
+    },
+    {
+      "id": "mt3tqfx",
+      "final_label": "hot_take",
+      "split": "train"
+    },
+    {
+      "id": "mt3uty6",
+      "final_label": "reaction",
+      "split": "train"
+    },
+    {
+      "id": "mt3z228",
+      "final_label": "hot_take",
+      "split": "test"
+    },
+    {
+      "id": "mt46bw3",
+      "final_label": "analysis",
+      "split": "test"
+    }
+  ]
+}

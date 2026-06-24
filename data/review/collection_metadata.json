@@ -1,0 +1,29 @@
+{
+  "collected_at_utc": "2026-06-24T05:36:30.564186+00:00",
+  "source": "https://api.pullpush.io/reddit/search/comment/",
+  "community": "r/reddeadredemption",
+  "raw_records": 8000,
+  "usable_candidates": 645,
+  "selected_records": 240,
+  "selected_proposed_distribution": {
+    "analysis": 80,
+    "reaction": 80,
+    "hot_take": 80
+  },
+  "unique_threads": 154,
+  "excluded": {
+    "weak_opinion_candidate": 2820,
+    "deleted": 353,
+    "too_short": 2649,
+    "not_opinion_candidate": 1272,
+    "pure_question": 160,
+    "quote_only": 34,
+    "instructions": 23,
+    "bot": 38,
+    "link_only": 3,
+    "troubleshooting": 1,
+    "duplicate_text": 2
+  },
+  "privacy": "Author/user fields were not retained.",
+  "warning": "All proposed labels require human review; final_label is intentionally blank."
+}
