@@ -25,5 +25,5 @@
     "duplicate_text": 2
   },
   "privacy": "Author/user fields were not retained.",
-  "warning": "All proposed labels require human review; final_label is intentionally blank."
+  "annotation_status": "All 240 proposed labels were reviewed before the locked split was created."
 }

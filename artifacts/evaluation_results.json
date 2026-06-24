@@ -1,0 +1,158 @@
+{
+  "accuracy": 0.5833333333333334,
+  "macro_f1": 0.5493796526054591,
+  "per_class": {
+    "analysis": {
+      "precision": 0.5789473684210527,
+      "recall": 0.9166666666666666,
+      "f1": 0.7096774193548387,
+      "support": 12
+    },
+    "hot_take": {
+      "precision": 0.5,
+      "recall": 0.5833333333333334,
+      "f1": 0.5384615384615384,
+      "support": 12
+    },
+    "reaction": {
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "support": 12
+    }
+  },
+  "confusion_matrix": [
+    [
+      11,
+      1,
+      0
+    ],
+    [
+      5,
+      7,
+      0
+    ],
+    [
+      3,
+      6,
+      3
+    ]
+  ],
+  "label_order": [
+    "analysis",
+    "hot_take",
+    "reaction"
+  ],
+  "model": "artifacts/model",
+  "test_ids": [
+    "msy77kp",
+    "mt3z228",
+    "msydf7f",
+    "msnwc87",
+    "mt062mw",
+    "msurqdn",
+    "mst3nr1",
+    "msmslqz",
+    "mslhc0w",
+    "mt46bw3",
+    "mt03nfv",
+    "msp1j1a",
+    "msxcte6",
+    "msuilww",
+    "msuxla1",
+    "mt31wew",
+    "mslzset",
+    "mspfnya",
+    "mstt8ol",
+    "mssveqx",
+    "mstz72p",
+    "msm0hqq",
+    "msql2h9",
+    "msoa1vw",
+    "msyavi4",
+    "mt3rq0m",
+    "msrv983",
+    "msz70mf",
+    "msrvg7p",
+    "msmkog6",
+    "msxrwib",
+    "msn8gqd",
+    "msyg1wp",
+    "msx5bso",
+    "mso3q88",
+    "mszangf"
+  ],
+  "ece": 0.22955100735028588,
+  "calibration_bins": [
+    {
+      "lower": 0.0,
+      "upper": 0.1,
+      "count": 0,
+      "accuracy": 0.0,
+      "mean_confidence": 0.0
+    },
+    {
+      "lower": 0.1,
+      "upper": 0.2,
+      "count": 0,
+      "accuracy": 0.0,
+      "mean_confidence": 0.0
+    },
+    {
+      "lower": 0.2,
+      "upper": 0.30000000000000004,
+      "count": 0,
+      "accuracy": 0.0,
+      "mean_confidence": 0.0
+    },
+    {
+      "lower": 0.30000000000000004,
+      "upper": 0.4,
+      "count": 36,
+      "accuracy": 0.5833333333333334,
+      "mean_confidence": 0.3537823259830475
+    },
+    {
+      "lower": 0.4,
+      "upper": 0.5,
+      "count": 0,
+      "accuracy": 0.0,
+      "mean_confidence": 0.0
+    },
+    {
+      "lower": 0.5,
+      "upper": 0.6000000000000001,
+      "count": 0,
+      "accuracy": 0.0,
+      "mean_confidence": 0.0
+    },
+    {
+      "lower": 0.6000000000000001,
+      "upper": 0.7000000000000001,
+      "count": 0,
+      "accuracy": 0.0,
+      "mean_confidence": 0.0
+    },
+    {
+      "lower": 0.7000000000000001,
+      "upper": 0.8,
+      "count": 0,
+      "accuracy": 0.0,
+      "mean_confidence": 0.0
+    },
+    {
+      "lower": 0.8,
+      "upper": 0.9,
+      "count": 0,
+      "accuracy": 0.0,
+      "mean_confidence": 0.0
+    },
+    {
+      "lower": 0.9,
+      "upper": 1.0,
+      "count": 0,
+      "accuracy": 0.0,
+      "mean_confidence": 0.0
+    }
+  ]
+}

@@ -4,8 +4,6 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
-import pandas as pd
-
 from takemeter.data import load_review_csv
 
 
@@ -27,4 +25,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

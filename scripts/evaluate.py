@@ -95,7 +95,14 @@ def main() -> None:
     correct = np.array(predictions) == test["final_label"].to_numpy()
     metrics = classification_metrics(test["final_label"].tolist(), predictions)
     ece, bins = expected_calibration_error(confidence, correct)
-    metrics.update({"model": args.model, "ece": ece, "calibration_bins": bins})
+    metrics.update(
+        {
+            "model": args.model,
+            "test_ids": test["id"].astype(str).tolist(),
+            "ece": ece,
+            "calibration_bins": bins,
+        }
+    )
     write_json(metrics, output_dir / "evaluation_results.json")
 
     prediction_frame = pd.DataFrame(
@@ -108,8 +115,11 @@ def main() -> None:
             **{f"prob_{label}": probabilities[:, i] for i, label in enumerate(LABELS)},
         }
     )
-    flags = prediction_frame["text"].map(marker_flags).apply(pd.Series)
-    prediction_frame = pd.concat([prediction_frame.reset_index(drop=True), flags], axis=1)
+    flags = prediction_frame["text"].map(marker_flags).apply(pd.Series).reset_index(drop=True)
+    prediction_frame = pd.concat(
+        [prediction_frame.reset_index(drop=True), flags],
+        axis=1,
+    )
     prediction_frame["word_count"] = prediction_frame["text"].str.split().str.len()
     prediction_frame["correct"] = correct
     prediction_frame.to_csv(output_dir / "distilbert_predictions.csv", index=False)
@@ -134,4 +144,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

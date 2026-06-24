@@ -1,0 +1,12 @@
+true_label,predicted_label,has_sarcasm_marker,has_evidence_marker,count,accuracy,mean_confidence,mean_word_count
+analysis,analysis,False,True,10,1.0,0.36009133,82.7
+analysis,analysis,True,True,1,1.0,0.3643737,253.0
+analysis,hot_take,False,True,1,0.0,0.34942204,32.0
+hot_take,analysis,False,False,4,0.0,0.3613084,83.25
+hot_take,analysis,True,True,1,0.0,0.3345009,52.0
+hot_take,hot_take,False,False,6,1.0,0.35693967,23.333333333333332
+hot_take,hot_take,False,True,1,1.0,0.33921686,37.0
+reaction,analysis,False,False,3,0.0,0.36131397,70.33333333333333
+reaction,hot_take,False,False,3,0.0,0.3433032,25.0
+reaction,hot_take,False,True,3,0.0,0.34237137,37.0
+reaction,reaction,False,False,3,1.0,0.33996722,24.0
