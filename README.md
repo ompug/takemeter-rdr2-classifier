@@ -101,23 +101,25 @@ reaction: a primarily emotional or personal response that does not develop an ar
 Return exactly one label: analysis, hot_take, or reaction. No punctuation or explanation.
 ```
 
-Groq metrics are not reported yet because no `GROQ_API_KEY` was available in
-the execution environment. The reproducible command is included below; the
-script writes raw outputs, parse failures, predictions, and complete metrics.
+The baseline completed all 36 locked test items with zero parsing failures. Raw
+responses and predictions are saved in `artifacts/groq_predictions.csv`.
 
 ## DistilBERT results
 
-| Metric | Result | Target |
-|---|---:|---:|
-| Accuracy | 0.583 | 0.700 |
-| Macro-F1 | 0.549 | 0.700 |
-| Analysis F1 | 0.710 | 0.600 |
-| Hot-take F1 | 0.538 | 0.600 |
-| Reaction F1 | 0.400 | 0.600 |
-| Majority accuracy | 0.333 | Meaningfully lower |
+| Metric | DistilBERT | Groq | Target |
+|---|---:|---:|---:|
+| Accuracy | 0.583 | 0.500 | 0.700 |
+| Macro-F1 | 0.549 | 0.459 | 0.700 |
+| Analysis F1 | 0.710 | 0.522 | 0.600 |
+| Hot-take F1 | 0.538 | 0.250 | 0.600 |
+| Reaction F1 | 0.400 | 0.606 | 0.600 |
+| Majority accuracy | 0.333 | 0.333 | Meaningfully lower |
 
-The model beats majority-class accuracy by 0.250, but it does not meet the
-overall or per-class success thresholds.
+DistilBERT beats majority-class accuracy by 0.250 and Groq by 0.167.
+DistilBERT also leads Groq by 0.083 accuracy and 0.090 macro-F1. Neither model
+meets the overall success thresholds. Groq meets the reaction F1 threshold but
+performs poorly on `hot_take`; DistilBERT meets the analysis threshold but
+performs poorly on `reaction`.
 
 Confusion matrix (rows are true labels, columns are predictions):
 
@@ -134,6 +136,21 @@ calibration error is 0.230, indicating substantial underconfidence.
 ![Confusion matrix](artifacts/confusion_matrix.png)
 
 ![Reliability diagram](artifacts/reliability_diagram.png)
+
+Groq confusion matrix:
+
+| True \ Predicted | analysis | hot_take | reaction |
+|---|---:|---:|---:|
+| analysis | 6 | 1 | 5 |
+| hot_take | 4 | 2 | 6 |
+| reaction | 1 | 1 | 10 |
+
+Groq has the opposite bias from DistilBERT: it recognizes reactions well but
+predicts only four hot takes, correctly identifying two. For example, it treats
+"Can't for the life of me get this to work..." as a reaction rather than the
+annotated unsupported evaluation, and treats a detailed but evaluative
+prequel argument as analysis. This shows that zero-shot definitions alone did
+not reliably separate developed evidence from confident evaluation.
 
 ## Error and shortcut analysis
 
@@ -213,7 +230,7 @@ recreates it in `artifacts/model/`.
 - `artifacts/confusion_matrix.png`
 - `artifacts/reliability_diagram.png`
 - `artifacts/groq_predictions.csv` and `artifacts/groq_metrics.json` after the
-  baseline is run
+  baseline run
 
 ## AI usage and specification reflection
 
@@ -224,18 +241,19 @@ error patterns were checked against saved test predictions before inclusion.
 No independent annotation, Groq result, or metric is claimed unless it was
 actually produced.
 
-The locked split and test discipline worked as intended. The main unmet
-specification is model quality: 240 examples are enough for a reproducible
-demonstration but not enough for DistilBERT to separate short emotional
-reactions from unsupported evaluations reliably. A stronger follow-up would
-add independently reviewed boundary examples, measure agreement, and improve
-reaction coverage before changing hyperparameters.
+The locked split and test discipline worked as intended: the saved DistilBERT
+and Groq test-ID lists match exactly. The main unmet specification is model
+quality. The 240 examples are enough for a reproducible comparison but not
+enough for either model to separate all boundary cases reliably. A stronger
+follow-up would add independently reviewed boundary examples, measure
+agreement, and improve reaction/hot-take coverage before changing
+hyperparameters.
 
 ## Demo outline (3–5 minutes)
 
 1. Explain the three discourse labels and one boundary example.
 2. Show the reviewed distribution, privacy fields, and locked split.
-3. Compare majority, Groq (when run), and DistilBERT metrics.
+3. Compare majority, Groq, and DistilBERT metrics.
 4. Explain the confusion matrix, reaction failure, and calibration diagram.
 5. Run the three prepared Gradio examples, including known mistakes.
 6. Close with the small-data and inter-annotator-reliability limitations.
